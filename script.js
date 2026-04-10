@@ -106,6 +106,7 @@ const DEFAULT_DATA = {
     p2: 'Our mission is to help vulnerable people overcome poverty through education, empowerment, healthcare, and social development \u2014 driven by integrity, compassion, and a vision for sustainable change.',
     values: ['Integrity & Transparency', 'Compassion & Service', 'Empowerment & Innovation', 'Unity & Cultural Respect']
   },
+  logo: 'images/logo.png',
   contact: { address: 'Kigali, Rwanda', phone: '+250 788 539 102', email: 'espoireda@gmail.com' },
   partners: [
     { name: 'Rwanda Governance Board', logo: 'images/partners/rgb-logo.png'         },
@@ -241,6 +242,11 @@ function renderPartners(data) {
   `).join('');
 }
 
+function renderLogo(data) {
+  const src = data.logo || 'images/logo.png';
+  document.querySelectorAll('.logo-img').forEach(img => { img.src = src; });
+}
+
 function renderSocial(data) {
   const links = (data.social || [])
     .filter(s => s.enabled && s.url && s.url !== '#' && s.url !== '')
@@ -261,6 +267,7 @@ function renderSocial(data) {
 // ===== INIT PAGE DATA =====
 (function initData() {
   const data = getData();
+  renderLogo(data);
   renderCarousel(data);
   renderStats(data);
   renderPrograms(data);

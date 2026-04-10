@@ -1,7 +1,13 @@
-// ===== SOCIAL LINKS (from localStorage) =====
-(function renderDonateSocial() {
+// ===== LOGO + SOCIAL LINKS (from localStorage) =====
+(function renderDonateInit() {
   try {
-    const data = JSON.parse(localStorage.getItem('eda_data') || '{}');
+    const data   = JSON.parse(localStorage.getItem('eda_data') || '{}');
+
+    // Logo
+    const logoSrc = data.logo || 'images/logo.png';
+    document.querySelectorAll('.logo-img').forEach(img => { img.src = logoSrc; });
+
+    // Social
     const social = data.social || [];
     const html = social
       .filter(s => s.enabled)

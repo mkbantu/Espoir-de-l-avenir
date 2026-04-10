@@ -1174,6 +1174,41 @@ input[type="file"].hidden-file { display: none; }
 }
 
 /* ===================================================
+   SITE LOGO SECTION
+   =================================================== */
+.logo-preview-wrap {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.logo-preview-box {
+  flex-shrink: 0;
+  width: 180px;
+  height: 120px;
+  border: 2px dashed var(--gray-300);
+  border-radius: 12px;
+  background: var(--gray-50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 12px;
+}
+
+.logo-preview-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.logo-upload-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* ===================================================
    PARTNERS SECTION
    =================================================== */
 .partners-cards-list {

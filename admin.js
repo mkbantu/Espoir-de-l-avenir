@@ -64,6 +64,7 @@ const DEFAULT_DATA = {
     { platform: 'LinkedIn',   icon: 'fab fa-linkedin-in',  url: '',  enabled: false },
     { platform: 'WhatsApp',   icon: 'fab fa-whatsapp',     url: '',  enabled: false }
   ],
+  logo: 'images/logo.png',
   partners: [
     { name: 'Rwanda Governance Board', logo: 'images/partners/rgb-logo.png'         },
     { name: 'UNHCR Rwanda',            logo: 'images/partners/unhcr-logo.svg'        },
@@ -1025,7 +1026,8 @@ function bindSeasonal() {
 //  ABOUT
 // ===================================================
 function renderAboutSection(data) {
-  const a = data.about;
+  const a   = data.about;
+  const logo = data.logo || 'images/logo.png';
   const valuesHTML = (a.values || []).map((v, i) => `
     <div class="value-row">
       <input type="text" class="value-input" data-index="${i}" value="${v}" placeholder="Value..." />
@@ -1036,6 +1038,33 @@ function renderAboutSection(data) {
   return `
     <div class="section-title">About Section</div>
     <div class="section-desc">Edit the About Us section content.</div>
+
+    <div class="card">
+      <div class="card-title"><i class="fas fa-image"></i> Site Logo</div>
+      <p style="font-size:0.85rem;color:var(--gray-600);margin-bottom:16px;line-height:1.6">
+        Upload or paste a URL for your logo. It will appear in the <strong>navbar</strong>, <strong>footer</strong>,
+        <strong>login screen</strong>, and <strong>sidebar</strong> across all pages automatically.
+      </p>
+      <div class="logo-preview-wrap">
+        <div class="logo-preview-box">
+          <img id="logoPreview" src="${logo}" alt="Site Logo" onerror="this.src='images/logo.png'" />
+        </div>
+        <div class="logo-upload-col">
+          <div class="form-group">
+            <label>Logo URL or Upload</label>
+            <div class="upload-row">
+              <input type="text" id="logoUrl" placeholder="https://... or upload a file" value="${logo}" />
+              <label class="btn-upload" for="logoFile"><i class="fas fa-upload"></i> Upload</label>
+              <input type="file" id="logoFile" class="hidden-file" accept="image/*" />
+            </div>
+          </div>
+          <div class="form-actions" style="margin-top:8px">
+            <button class="btn btn-save" id="btnSaveLogo"><i class="fas fa-save"></i> Save Logo</button>
+            <button class="btn btn-cancel" id="btnResetLogo"><i class="fas fa-undo"></i> Reset to Default</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="card">
       <div class="card-title"><i class="fas fa-image"></i> About Image</div>
@@ -1082,6 +1111,35 @@ function renderAboutSection(data) {
 }
 
 function bindAbout() {
+  // --- Logo ---
+  bindImageUpload('logoFile', 'logoUrl', 'logoPreview');
+
+  // Live URL preview
+  document.getElementById('logoUrl').addEventListener('input', () => {
+    const v = document.getElementById('logoUrl').value.trim();
+    if (v) document.getElementById('logoPreview').src = v;
+  });
+
+  document.getElementById('btnSaveLogo').addEventListener('click', () => {
+    const d   = getData();
+    const url = document.getElementById('logoUrl').value.trim();
+    if (!url) { showToast('Please enter a logo URL or upload a file.', true); return; }
+    d.logo = url;
+    saveData(d);
+    // Update admin panel's own logo images live
+    applyLogoToAdminPanel(url);
+  });
+
+  document.getElementById('btnResetLogo').addEventListener('click', () => {
+    const d = getData();
+    d.logo  = 'images/logo.png';
+    saveData(d);
+    document.getElementById('logoUrl').value = 'images/logo.png';
+    document.getElementById('logoPreview').src = 'images/logo.png';
+    applyLogoToAdminPanel('images/logo.png');
+  });
+
+  // --- About Image ---
   bindImageUpload('abImgFile', 'abImg', 'abImgPreview');
 
   document.getElementById('btnAddValue').addEventListener('click', () => {
@@ -1854,6 +1912,19 @@ function bindDonate() {
     saveData(d);
   });
 }
+
+// ===== LOGO — apply saved logo to admin panel's own images =====
+function applyLogoToAdminPanel(src) {
+  document.querySelectorAll('.logo-img').forEach(img => { img.src = src; });
+}
+
+(function initAdminLogo() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    const logo  = saved.logo || 'images/logo.png';
+    applyLogoToAdminPanel(logo);
+  } catch {}
+})();
 
 // ===== INIT =====
 checkLogin();

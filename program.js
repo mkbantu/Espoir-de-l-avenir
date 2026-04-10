@@ -18,9 +18,10 @@ function getData() {
     return {
       programs: saved.programs && saved.programs.length ? saved.programs : DEFAULT_PROGRAMS,
       contact:  saved.contact  || { address:'Kigali, Rwanda', phone:'+250 788 539 102', email:'espoireda@gmail.com' },
-      social:   saved.social   || []
+      social:   saved.social   || [],
+      logo:     saved.logo     || 'images/logo.png'
     };
-  } catch { return { programs: DEFAULT_PROGRAMS, contact: {}, social: [] }; }
+  } catch { return { programs: DEFAULT_PROGRAMS, contact: {}, social: [], logo: 'images/logo.png' }; }
 }
 
 // ===== RENDER PAGE =====
@@ -84,6 +85,10 @@ function getData() {
   ['pgAddress','ftAddress'].forEach(id => { const el=document.getElementById(id); if(el&&c.address) el.textContent=c.address; });
   ['pgPhone','ftPhone'].forEach(id => { const el=document.getElementById(id); if(el&&c.phone) el.textContent=c.phone; });
   ['pgEmail','ftEmail'].forEach(id => { const el=document.getElementById(id); if(el&&c.email) el.textContent=c.email; });
+
+  // Logo
+  const logoSrc = data.logo || 'images/logo.png';
+  document.querySelectorAll('.logo-img').forEach(img => { img.src = logoSrc; });
 
   // Social links
   const socialHtml = (data.social || [])
