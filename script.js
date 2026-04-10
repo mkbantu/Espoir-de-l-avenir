@@ -13,14 +13,62 @@ const DEFAULT_DATA = {
     { icon: 'fas fa-hands-helping',  count: 320,  label: 'Volunteers'            }
   ],
   programs: [
-    { icon: 'fas fa-graduation-cap',   title: 'Education',                desc: 'Scholarships and support for secondary and university students from vulnerable families.'         },
-    { icon: 'fas fa-child',            title: 'Orphans Program',          desc: 'Providing shelter, education, healthcare, and emotional support for orphaned children.'           },
-    { icon: 'fas fa-heartbeat',        title: 'Healthcare',               desc: 'Ensuring access to quality medical care and health services for vulnerable populations.'          },
-    { icon: 'fas fa-hand-holding-usd', title: 'Economic Empowerment',     desc: 'Training programs and microfinance initiatives to build sustainable livelihoods.'                },
-    { icon: 'fas fa-female',           title: 'Youth & Women Empowerment',desc: 'Vocational skills development and leadership training for youth and women.'                      },
-    { icon: 'fas fa-tint',             title: 'Water & Sanitation',       desc: 'Clean water access and sanitation infrastructure for underserved communities.'                   },
-    { icon: 'fas fa-mosque',           title: 'Dawat Project',            desc: 'Promoting Islamic values, cultural respect, and spiritual development within communities.'        },
-    { icon: 'fas fa-utensils',         title: 'Seasonal Programs',        desc: 'Iftar distribution, Udhiyat/Qurban, and other seasonal support initiatives.'                    }
+    {
+      icon: 'fas fa-graduation-cap', title: 'Education',
+      desc: 'Scholarships and support for secondary and university students from vulnerable families.',
+      img: 'images/Picture28-1024x502.jpg',
+      longDesc: 'EDA\'s Education program bridges the gap between potential and opportunity for Rwanda\'s most vulnerable students. We fund school fees, provide scholastic materials, uniforms, and mentorship — ensuring no child misses out on education due to poverty. From primary school support to university scholarships, we walk alongside students every step of their academic journey.',
+      activities: ['Secondary school scholarships', 'University bursaries', 'School supply kits', 'Mentorship & tutoring', 'Back-to-school campaigns']
+    },
+    {
+      icon: 'fas fa-child', title: 'Orphans Program',
+      desc: 'Providing shelter, education, healthcare, and emotional support for orphaned children.',
+      img: 'images/Picture26.jpg',
+      longDesc: 'Thousands of children in Rwanda have lost one or both parents. EDA\'s Orphans Program ensures these children do not face the world alone. We provide a nurturing environment, covering their basic needs — food, clothing, medical care — while investing in their education and emotional well-being to give them a hopeful future.',
+      activities: ['Food & nutritional support', 'Educational sponsorship', 'Healthcare access', 'Psychosocial counselling', 'Safe housing support']
+    },
+    {
+      icon: 'fas fa-heartbeat', title: 'Healthcare',
+      desc: 'Ensuring access to quality medical care and health services for vulnerable populations.',
+      img: 'images/895A0460-1024x487.jpg',
+      longDesc: 'Good health is a right, not a privilege. EDA partners with local clinics and health workers to bring medical consultations, screenings, and treatment to families who cannot afford care. Our mobile health campaigns reach the most remote communities in Rwanda, providing critical services where they are needed most.',
+      activities: ['Free medical consultations', 'Health screening camps', 'Medication support', 'Maternal & child health', 'Health education workshops']
+    },
+    {
+      icon: 'fas fa-hand-holding-usd', title: 'Economic Empowerment',
+      desc: 'Training programs and microfinance initiatives to build sustainable livelihoods.',
+      img: 'images/MIBQ5453_yb1jF2W-1.jpg',
+      longDesc: 'Breaking the cycle of poverty requires more than charity — it requires skills and opportunity. EDA\'s Economic Empowerment program trains individuals in income-generating trades, connects them to microfinance options, and supports small business startups so that families can build lasting financial independence.',
+      activities: ['Vocational skills training', 'Microfinance access', 'Business startup support', 'Financial literacy workshops', 'Job placement assistance']
+    },
+    {
+      icon: 'fas fa-female', title: 'Youth & Women Empowerment',
+      desc: 'Vocational skills development and leadership training for youth and women.',
+      img: 'images/Youth-Impowering-1024x614.jpg',
+      longDesc: 'Women and youth are the backbone of Rwanda\'s future. EDA invests in them through targeted leadership programs, vocational training, and mentorship. By empowering women and young people with skills, confidence, and resources, we help create a generation of leaders who drive positive change in their communities.',
+      activities: ['Leadership training', 'Tailoring & craft workshops', 'Youth entrepreneurship camps', 'Women\'s savings groups', 'Mentorship circles']
+    },
+    {
+      icon: 'fas fa-tint', title: 'Water & Sanitation',
+      desc: 'Clean water access and sanitation infrastructure for underserved communities.',
+      img: 'images/umuganda-1-1024x768.jpg',
+      longDesc: 'Access to clean water transforms entire communities. EDA works with local leaders and volunteers to build water points, improve sanitation facilities, and educate families on hygiene practices. Clean water means healthier children, more time for education, and a stronger community overall.',
+      activities: ['Water point construction', 'Latrine installation', 'Hygiene education campaigns', 'Community clean-up days', 'Water quality testing']
+    },
+    {
+      icon: 'fas fa-mosque', title: 'Dawat Project',
+      desc: 'Promoting Islamic values, cultural respect, and spiritual development within communities.',
+      img: 'images/seminer_n-1024x768.jpg',
+      longDesc: 'The Dawat Project is EDA\'s spiritual outreach arm, promoting Islamic values of compassion, unity, and service. Through seminars, Quran education, and community gatherings, we nurture spiritual growth while reinforcing the social bonds that hold communities together. The project embraces all people in a spirit of respect and brotherhood.',
+      activities: ['Quranic education classes', 'Islamic seminars & lectures', 'Community iftars', 'Youth spiritual retreats', 'Interfaith dialogue events']
+    },
+    {
+      icon: 'fas fa-utensils', title: 'Seasonal Programs',
+      desc: 'Iftar distribution, Udhiyat/Qurban, and other seasonal support initiatives.',
+      img: 'images/Youth-Impowering-1-1024x614.jpg',
+      longDesc: 'EDA marks every sacred season with acts of generosity. During Ramadan we distribute Iftar meals to hundreds of fasting individuals and families. At Eid al-Adha we organise Qurban/Udhiyat meat distribution to the most vulnerable. These seasonal programs remind us that giving is not a one-time act but a way of life.',
+      activities: ['Ramadan Iftar distribution', 'Eid al-Adha Qurban', 'Food basket campaigns', 'Zakat collection & distribution', 'Holiday gift programmes']
+    }
   ],
   gallery: [
     { src: 'images/Picture6-300x199.jpg',   alt: 'Community Activity'        },
@@ -59,7 +107,13 @@ const DEFAULT_DATA = {
     values: ['Integrity & Transparency', 'Compassion & Service', 'Empowerment & Innovation', 'Unity & Cultural Respect']
   },
   contact: { address: 'Kigali, Rwanda', phone: '+250 788 539 102', email: 'espoireda@gmail.com' },
-  partners: ['Rwanda Governance Board', 'UNHCR Rwanda', 'UNICEF Rwanda', 'Ministry of Education', 'Local NGO Network']
+  partners: [
+    { name: 'Rwanda Governance Board', logo: 'images/partners/rgb-logo.png'         },
+    { name: 'UNHCR Rwanda',            logo: 'images/partners/unhcr-logo.svg'        },
+    { name: 'UNICEF Rwanda',           logo: 'images/partners/unicef-logo.png'       },
+    { name: 'Ministry of Education',   logo: 'images/partners/mineduc-logo.svg'      },
+    { name: 'Local NGO Network',       logo: 'images/partners/ngo-network-logo.png'  }
+  ]
 };
 
 function getData() {
@@ -99,12 +153,15 @@ function renderStats(data) {
 function renderPrograms(data) {
   const grid = document.getElementById('programsGrid');
   if (!grid) return;
-  grid.innerHTML = data.programs.map(p => `
+  grid.innerHTML = data.programs.map((p, i) => `
     <div class="program-card">
       <div class="program-icon"><i class="${p.icon}"></i></div>
       <h3>${p.title}</h3>
       <p>${p.desc}</p>
-      <a href="#" class="card-link">Read More <i class="fas fa-arrow-right"></i></a>
+      <div class="program-card-actions">
+        <a href="program.html?id=${i}" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        <a href="donate.html?for=${encodeURIComponent(p.title)}#give" class="card-donate-btn"><i class="fas fa-heart"></i> Donate</a>
+      </div>
     </div>
   `).join('');
 }
@@ -174,7 +231,31 @@ function renderContact(data) {
 function renderPartners(data) {
   const row = document.getElementById('partnersRow');
   if (!row) return;
-  row.innerHTML = data.partners.map(p => `<div class="partner-logo">${p}</div>`).join('');
+  const partners = (data.partners || []).map(p => typeof p === 'string' ? { name: p, logo: '' } : p);
+  row.innerHTML = partners.map(p => `
+    <div class="partner-logo">
+      ${p.logo
+        ? `<img src="${p.logo}" alt="${p.name}" class="partner-logo-img-site" title="${p.name}" />`
+        : `<span class="partner-logo-text">${p.name}</span>`}
+    </div>
+  `).join('');
+}
+
+function renderSocial(data) {
+  const links = (data.social || [])
+    .filter(s => s.enabled && s.url && s.url !== '#' && s.url !== '')
+    .concat((data.social || []).filter(s => s.enabled && (s.url === '#' || s.url === '')))
+    .filter(s => s.enabled);
+
+  const html = (data.social || [])
+    .filter(s => s.enabled)
+    .map(s => `<a href="${s.url || '#'}" target="_blank" rel="noopener" title="${s.platform}"><i class="${s.icon}"></i></a>`)
+    .join('');
+
+  ['topbarSocial', 'contactSocial', 'footerSocial'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = html;
+  });
 }
 
 // ===== INIT PAGE DATA =====
@@ -188,6 +269,7 @@ function renderPartners(data) {
   renderAbout(data);
   renderContact(data);
   renderPartners(data);
+  renderSocial(data);
 })();
 
 // ===== CAROUSEL =====
@@ -342,33 +424,69 @@ amountBtns.forEach(btn => {
 document.getElementById('donateBtn').addEventListener('click', (e) => {
   e.preventDefault();
   const activeBtn = document.querySelector('.amount-btn.active');
-  let amount;
-  if (activeBtn.dataset.amount === 'custom') {
-    amount = document.getElementById('customInput').value;
-    if (!amount || amount <= 0) {
+  if (activeBtn && activeBtn.dataset.amount === 'custom') {
+    const val = document.getElementById('customInput').value;
+    if (!val || val <= 0) {
       alert('Please enter a valid donation amount.');
       return;
     }
-    amount = '$' + amount;
+    window.location.href = 'donate.html#give';
   } else {
-    amount = '$' + activeBtn.dataset.amount;
+    window.location.href = 'donate.html#give';
   }
-  alert(`Thank you for your generous donation of ${amount}!\n\nYou will be redirected to our secure payment page.`);
 });
 
 // ===== CONTACT FORM =====
-document.getElementById('contactForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const msg = document.getElementById('formMsg');
-  msg.textContent = 'Sending your message...';
-  msg.className = 'form-msg';
+// ===== CONTACT FORM — WhatsApp + Gmail =====
+function getContactFormData() {
+  const name    = document.getElementById('formName').value.trim();
+  const email   = document.getElementById('formEmail').value.trim();
+  const subject = document.getElementById('formSubject').value.trim();
+  const message = document.getElementById('formMessage').value.trim();
+  return { name, email, subject, message };
+}
 
-  setTimeout(() => {
-    msg.textContent = 'Thank you! Your message has been sent successfully. We will get back to you soon.';
-    msg.className = 'form-msg success';
-    e.target.reset();
-    setTimeout(() => { msg.textContent = ''; }, 5000);
-  }, 1200);
+function validateContactForm() {
+  const { name, email, message } = getContactFormData();
+  const msg = document.getElementById('formMsg');
+  if (!name || !email || !message) {
+    msg.textContent = 'Please fill in your name, email and message.';
+    msg.className = 'form-msg error';
+    setTimeout(() => { msg.textContent = ''; msg.className = 'form-msg'; }, 4000);
+    return false;
+  }
+  return true;
+}
+
+function getContactSettings() {
+  let waNumber = '250785310052';
+  let toEmail  = 'espoireda@gmail.com';
+  try {
+    const saved = JSON.parse(localStorage.getItem('eda_data') || '{}');
+    if (saved.contact) {
+      if (saved.contact.whatsapp) waNumber = saved.contact.whatsapp.replace(/\D/g, '');
+      if (saved.contact.email)    toEmail  = saved.contact.email;
+    }
+  } catch {}
+  return { waNumber, toEmail };
+}
+
+document.getElementById('btnSendWA').addEventListener('click', () => {
+  if (!validateContactForm()) return;
+  const { name, email, subject, message } = getContactFormData();
+  const { waNumber } = getContactSettings();
+  const text = `*New Message from EDA Website*\n\n*Name:* ${name}\n*Email:* ${email}\n*Subject:* ${subject}\n\n*Message:*\n${message}`;
+  window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(text)}`, '_blank');
+  document.getElementById('contactForm').reset();
+});
+
+document.getElementById('btnSendGmail').addEventListener('click', () => {
+  if (!validateContactForm()) return;
+  const { name, email, subject, message } = getContactFormData();
+  const { toEmail } = getContactSettings();
+  const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(toEmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`, '_blank');
+  document.getElementById('contactForm').reset();
 });
 
 // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====

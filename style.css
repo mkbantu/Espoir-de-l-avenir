@@ -289,6 +289,8 @@ img { max-width: 100%; display: block; }
   box-shadow: var(--shadow);
   transition: all var(--transition);
   border-bottom: 4px solid transparent;
+  display: flex;
+  flex-direction: column;
 }
 .program-card:hover { transform: translateY(-8px); border-bottom-color: var(--red); box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
 .program-icon {
@@ -303,6 +305,30 @@ img { max-width: 100%; display: block; }
 .program-card p  { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; }
 .card-link { color: var(--red); font-size: 0.85rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; transition: gap var(--transition); }
 .card-link:hover { gap: 10px; }
+
+.program-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #f0f0f0;
+  flex-wrap: wrap;
+}
+.card-donate-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--red);
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+.card-donate-btn:hover { background: #c1121f; transform: translateY(-1px); }
 
 /* ===== SEASONAL ===== */
 .seasonal { background: var(--white); }
@@ -395,15 +421,34 @@ img { max-width: 100%; display: block; }
 .partners { background: var(--white); }
 .partners-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
 .partner-logo {
-  padding: 18px 30px;
+  padding: 14px 24px;
   border: 2px solid #e0e0e0;
   border-radius: 10px;
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--text-muted);
   transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  min-height: 70px;
+  background: #fff;
 }
-.partner-logo:hover { border-color: var(--red); color: var(--red); transform: translateY(-3px); }
+.partner-logo:hover { border-color: var(--red); transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+.partner-logo-img-site {
+  max-height: 50px;
+  max-width: 140px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+.partner-logo-text {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  text-align: center;
+}
 
 /* ===== CONTACT ===== */
 .contact { background: var(--gray); }
@@ -444,6 +489,46 @@ img { max-width: 100%; display: block; }
 }
 .contact-form input:focus, .contact-form textarea:focus { border-color: var(--red); }
 .contact-form textarea { resize: vertical; margin-bottom: 18px; }
+.form-send-btns {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.btn-send-wa {
+  flex: 1;
+  background: #25d366;
+  color: #fff;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-send-wa:hover { background: #1ebe57; transform: translateY(-1px); }
+.btn-send-gmail {
+  flex: 1;
+  background: var(--red);
+  color: #fff;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-send-gmail:hover { background: #c1121f; transform: translateY(-1px); }
 .form-msg { margin-top: 10px; font-size: 0.9rem; font-weight: 600; }
 .form-msg.success { color: #2e7d32; }
 .form-msg.error { color: var(--red); }

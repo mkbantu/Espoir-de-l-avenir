@@ -6,6 +6,7 @@
   <title>Donate – Espoir De L'Avenir</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="donate.css" />
+  <link rel="stylesheet" href="chatbot.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
@@ -16,11 +17,7 @@
       <span><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</span>
       <span><i class="fas fa-phone"></i> +250 788 539 102</span>
       <span><i class="fas fa-envelope"></i> espoireda@gmail.com</span>
-      <div class="topbar-social">
-        <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        <a href="#"><i class="fab fa-x-twitter"></i></a>
-      </div>
+      <div class="topbar-social" id="topbarSocial"></div>
     </div>
   </div>
 
@@ -28,7 +25,7 @@
   <nav class="navbar">
     <div class="container nav-inner">
       <div class="logo">
-        <img src="logo_updat-removebg-preview.png" alt="Espoir De L'Avenir" class="logo-img" />
+        <img src="images/logo.png" alt="Espoir De L'Avenir" class="logo-img" />
       </div>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -63,7 +60,6 @@
             <li><a href="index.html#programs">Dawat Project</a></li>
           </ul>
         </li>
-        <li><a href="#" class="nav-login">Login</a></li>
         <li><a href="donate.html" class="nav-donate">Donate Here</a></li>
       </ul>
     </div>
@@ -305,14 +301,10 @@
     <div class="container footer-grid">
       <div class="footer-col">
         <div class="footer-logo">
-          <img src="logo_updat-removebg-preview.png" alt="Espoir De L'Avenir" class="logo-img footer-logo-img" />
+          <img src="images/logo.png" alt="Espoir De L'Avenir" class="logo-img footer-logo-img" />
         </div>
         <p>Together for our better future. Empowering Rwandan communities since 2014.</p>
-        <div class="footer-social">
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-x-twitter"></i></a>
-        </div>
+        <div class="footer-social" id="footerSocial"></div>
       </div>
       <div class="footer-col">
         <h4>Quick Links</h4>
@@ -358,5 +350,6 @@
   <div class="donate-toast" id="donateToast"></div>
 
   <script src="donate.js"></script>
+  <script src="chatbot.js"></script>
 </body>
 </html>

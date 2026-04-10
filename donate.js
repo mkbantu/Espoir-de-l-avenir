@@ -1,3 +1,19 @@
+// ===== SOCIAL LINKS (from localStorage) =====
+(function renderDonateSocial() {
+  try {
+    const data = JSON.parse(localStorage.getItem('eda_data') || '{}');
+    const social = data.social || [];
+    const html = social
+      .filter(s => s.enabled)
+      .map(s => `<a href="${s.url || '#'}" target="_blank" rel="noopener" title="${s.platform}"><i class="${s.icon}"></i></a>`)
+      .join('');
+    ['topbarSocial', 'footerSocial'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.innerHTML = html;
+    });
+  } catch {}
+})();
+
 // ===== HAMBURGER / MOBILE NAV =====
 const hamburger = document.getElementById('hamburger');
 const navLinks  = document.getElementById('nav-links');

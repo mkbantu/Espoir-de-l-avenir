@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program – Espoir De L'Avenir</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="program.css" />
+  <link rel="stylesheet" href="chatbot.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fas fa-map-marker-alt"></i> <span id="pgAddress">Kigali, Rwanda</span></span>
+      <span><i class="fas fa-phone"></i> <span id="pgPhone">+250 788 539 102</span></span>
+      <span><i class="fas fa-envelope"></i> <span id="pgEmail">espoireda@gmail.com</span></span>
+      <div class="topbar-social" id="topbarSocial"></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <img src="images/logo.png" alt="Espoir De L'Avenir" class="logo-img" />
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#">About Us <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html#about">General Info</a></li>
+            <li><a href="index.html#contact">Contact Us</a></li>
+            <li><a href="index.html#partners">Our Partners</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Our Programs <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu" id="programsDropdown">
+            <li><a href="index.html#programs">All Programs</a></li>
+          </ul>
+        </li>
+        <li><a href="donate.html" class="nav-donate">Donate Here</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="prog-hero" id="progHero">
+    <img id="progHeroImg" src="" alt="" class="prog-hero-bg" />
+    <div class="prog-hero-overlay"></div>
+    <div class="prog-hero-content container">
+      <a href="index.html#programs" class="prog-breadcrumb"><i class="fas fa-arrow-left"></i> All Programs</a>
+      <div class="prog-hero-icon" id="progHeroIcon"><i class="fas fa-hands-helping"></i></div>
+      <h1 id="progHeroTitle">Program</h1>
+      <p id="progHeroDesc"></p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="prog-main container">
+
+    <!-- ABOUT -->
+    <section class="prog-section">
+      <div class="prog-section-label"><i class="fas fa-info-circle"></i> About This Program</div>
+      <p class="prog-long-desc" id="progLongDesc"></p>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section class="prog-section">
+      <div class="prog-section-label"><i class="fas fa-list-check"></i> Key Activities</div>
+      <ul class="prog-activities" id="progActivities"></ul>
+    </section>
+
+    <!-- DONATE CTA -->
+    <section class="prog-donate-cta" id="progDonateCta">
+      <div class="prog-cta-inner">
+        <div class="prog-cta-text">
+          <h2>Support This Program</h2>
+          <p>Your donation goes directly to <span id="ctaProgramName">this program</span> and makes a real difference in people's lives.</p>
+        </div>
+        <a id="progDonateBtn" href="donate.html#give" class="btn-prog-donate">
+          <i class="fas fa-heart"></i> Donate to This Program
+        </a>
+      </div>
+    </section>
+
+    <!-- OTHER PROGRAMS -->
+    <section class="prog-section">
+      <div class="prog-section-label"><i class="fas fa-th-large"></i> Other Programs</div>
+      <div class="prog-others-grid" id="progOthers"></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="images/logo.png" alt="Espoir De L'Avenir" class="logo-img footer-logo-img" />
+        </div>
+        <p>Together for our better future. Empowering Rwandan communities since 2014.</p>
+        <div class="footer-social" id="footerSocial"></div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#programs">Our Programs</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-map-marker-alt"></i> <span id="ftAddress">Kigali, Rwanda</span></p>
+        <p><i class="fas fa-phone"></i> <span id="ftPhone">+250 788 539 102</span></p>
+        <p><i class="fas fa-envelope"></i> <span id="ftEmail">espoireda@gmail.com</span></p>
+        <a href="donate.html#give" class="btn btn-primary footer-donate">Donate Now</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Espoir De L'Avenir. All rights reserved. | Kigali, Rwanda</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="program.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
