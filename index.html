@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espoir De L'Avenir – Hope for the Future</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</span>
+      <span><i class="fas fa-phone"></i> +250 788 539 102</span>
+      <span><i class="fas fa-envelope"></i> espoireda@gmail.com</span>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <img src="logo_updat-removebg-preview.png" alt="Espoir De L'Avenir" class="logo-img" />
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li class="dropdown">
+          <a href="#">About Us <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#about">General Info</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#partners">Our Partners</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Seasonal Programs <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#seasonal">Iftar for the Fasting</a></li>
+            <li><a href="#seasonal">Udhiyat / Qurban</a></li>
+            <li><a href="#seasonal">Best Days</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Our Programs <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#programs">Education</a></li>
+            <li><a href="#programs">Orphans Program</a></li>
+            <li><a href="#programs">Healthcare</a></li>
+            <li><a href="#programs">Economic Empowerment</a></li>
+            <li><a href="#programs">Youth &amp; Women Empowerment</a></li>
+            <li><a href="#programs">Water &amp; Sanitation</a></li>
+            <li><a href="#programs">Dawat Project</a></li>
+          </ul>
+        </li>
+        <li><a href="#" class="nav-login">Login</a></li>
+        <li><a href="donate.html" class="nav-donate">Donate Here</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO / CAROUSEL -->
+  <section class="hero" id="home">
+    <div class="carousel" id="carouselInner">
+      <!-- Slides rendered by JS -->
+    </div>
+    <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+    <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- STATS BANNER -->
+  <section class="stats-banner">
+    <div class="container stats-grid" id="statsGrid">
+      <!-- Stats rendered by JS -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img id="about-img" src="" alt="About EDA" />
+        <div class="about-badge">
+          <span>Est.</span>
+          <strong id="about-badge-year">2014</strong>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">About Us</span>
+        <h2 id="about-title"></h2>
+        <p id="about-p1"></p>
+        <p id="about-p2"></p>
+        <div class="about-values" id="about-values">
+          <!-- Values rendered by JS -->
+        </div>
+        <a href="#programs" class="btn btn-primary">Our Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs section" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Do</span>
+        <h2>Our Programs</h2>
+        <p>Comprehensive programs addressing the root causes of poverty across Rwandan communities.</p>
+      </div>
+      <div class="programs-grid" id="programsGrid">
+        <!-- Program cards rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASONAL PROGRAMS -->
+  <section class="seasonal section" id="seasonal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Seasonal</span>
+        <h2>Seasonal Programs</h2>
+        <p>Special initiatives aligned with important religious and cultural seasons.</p>
+      </div>
+      <div class="seasonal-grid" id="seasonalGrid">
+        <!-- Seasonal cards rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Gallery</span>
+        <h2>Our Work in Action</h2>
+        <p>Moments captured from our programs and community activities.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Gallery items rendered by JS -->
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+      <img src="" alt="Lightbox" id="lightboxImg" />
+    </div>
+  </section>
+
+  <!-- DONATE -->
+  <section class="donate section" id="donate">
+    <div class="container donate-inner">
+      <div class="donate-text">
+        <span class="section-label">Make a Difference</span>
+        <h2>Support Our Mission</h2>
+        <p>Your donation helps us provide education, healthcare, and economic empowerment to vulnerable Rwandan communities. Every contribution counts.</p>
+        <div class="donate-amounts">
+          <button class="amount-btn active" data-amount="10">$10</button>
+          <button class="amount-btn" data-amount="25">$25</button>
+          <button class="amount-btn" data-amount="50">$50</button>
+          <button class="amount-btn" data-amount="100">$100</button>
+          <button class="amount-btn" data-amount="custom">Custom</button>
+        </div>
+        <div class="custom-amount" id="customAmount" style="display:none">
+          <input type="number" id="customInput" placeholder="Enter amount ($)" min="1" />
+        </div>
+        <a href="#" class="btn btn-primary donate-btn" id="donateBtn">Donate Now</a>
+      </div>
+      <div class="donate-img">
+        <img src="images/Youth-Impowering-1024x614.jpg" alt="Donate" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="partners section" id="partners">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Partners</span>
+        <h2>Our Partners</h2>
+        <p>Organizations that share our vision for a better future.</p>
+      </div>
+      <div class="partners-row" id="partnersRow">
+        <!-- Partners rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-label">Get In Touch</span>
+        <h2>Contact Us</h2>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div><strong>Address</strong><p id="contact-address">Kigali, Rwanda</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div><strong>Phone</strong><p id="contact-phone">+250 788 539 102</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div><strong>Email</strong><p id="contact-email">espoireda@gmail.com</p></div>
+        </div>
+        <div class="contact-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Send a Message</h3>
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="logo_updat-removebg-preview.png" alt="Espoir De L'Avenir" class="logo-img footer-logo-img" />
+        </div>
+        <p>Together for our better future. Empowering Rwandan communities since 2014.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Our Programs</a></li>
+          <li><a href="#seasonal">Seasonal Programs</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Programs</h4>
+        <ul>
+          <li><a href="#programs">Education</a></li>
+          <li><a href="#programs">Orphans Program</a></li>
+          <li><a href="#programs">Healthcare</a></li>
+          <li><a href="#programs">Economic Empowerment</a></li>
+          <li><a href="#programs">Youth &amp; Women</a></li>
+          <li><a href="#programs">Water &amp; Sanitation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
+        <p><i class="fas fa-phone"></i> +250 788 539 102</p>
+        <p><i class="fas fa-envelope"></i> espoireda@gmail.com</p>
+        <a href="#donate" class="btn btn-primary footer-donate">Donate Now</a>
+        <br><br>
+        <a href="admin.html" class="admin-panel-link"><i class="fas fa-lock"></i> Admin Panel</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Espoir De L'Avenir. All rights reserved. | Kigali, Rwanda</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

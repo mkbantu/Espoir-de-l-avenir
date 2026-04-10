@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate – Espoir De L'Avenir</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="donate.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</span>
+      <span><i class="fas fa-phone"></i> +250 788 539 102</span>
+      <span><i class="fas fa-envelope"></i> espoireda@gmail.com</span>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <img src="logo_updat-removebg-preview.png" alt="Espoir De L'Avenir" class="logo-img" />
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#">About Us <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html#about">General Info</a></li>
+            <li><a href="index.html#contact">Contact Us</a></li>
+            <li><a href="index.html#partners">Our Partners</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Seasonal Programs <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html#seasonal">Iftar for the Fasting</a></li>
+            <li><a href="index.html#seasonal">Udhiyat / Qurban</a></li>
+            <li><a href="index.html#seasonal">Best Days</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Our Programs <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html#programs">Education</a></li>
+            <li><a href="index.html#programs">Orphans Program</a></li>
+            <li><a href="index.html#programs">Healthcare</a></li>
+            <li><a href="index.html#programs">Economic Empowerment</a></li>
+            <li><a href="index.html#programs">Youth &amp; Women Empowerment</a></li>
+            <li><a href="index.html#programs">Water &amp; Sanitation</a></li>
+            <li><a href="index.html#programs">Dawat Project</a></li>
+          </ul>
+        </li>
+        <li><a href="#" class="nav-login">Login</a></li>
+        <li><a href="donate.html" class="nav-donate">Donate Here</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="donate-hero">
+    <img id="dhHeroImg" src="images/895A0569-1024x495.jpg" alt="Donate" class="donate-hero-bg" />
+    <div class="donate-hero-overlay"></div>
+    <div class="donate-hero-content container">
+      <span class="section-label" id="dhHeroLabel">Make a Difference</span>
+      <h1 id="dhHeroTitle">Donate Here</h1>
+      <p id="dhHeroSubtitle">Every contribution — big or small — transforms lives in Rwandan communities through education, healthcare, and empowerment.</p>
+      <a href="#give" class="btn btn-primary">Give Now <i class="fas fa-heart"></i></a>
+      <a href="#methods" class="btn btn-outline">Payment Methods <i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- TRUST BADGE -->
+  <div class="trust-bar">
+    <div class="container trust-inner">
+      <div class="trust-item"><i class="fas fa-university"></i> Bank of Kigali confirmed account in good standing since Feb 2015</div>
+      <div class="trust-item"><i class="fas fa-shield-alt"></i> Officially registered NGO — RGB Certificate No: 223/RGB/NGO/IP/04/2018</div>
+      <div class="trust-item"><i class="fas fa-lock"></i> 100% of funds go directly to programs</div>
+    </div>
+  </div>
+
+  <!-- DONATION TIERS -->
+  <section class="tiers-section section" id="give">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Choose Your Impact</span>
+        <h2>How Much Would You Like to Give?</h2>
+        <p>Select a giving level below — each amount creates a real, measurable difference in someone's life.</p>
+      </div>
+      <div class="tiers-grid" id="tiersGrid">
+        <!-- Rendered by donate.js from localStorage -->
+      </div>
+
+      <!-- CUSTOM AMOUNT -->
+      <div class="custom-give">
+        <h3>Or Enter a Custom Amount</h3>
+        <div class="custom-give-row">
+          <span class="currency-prefix">$</span>
+          <input type="number" id="customGiveInput" placeholder="Enter amount" min="1" />
+          <button class="btn btn-primary" onclick="selectCustom()">Continue <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT METHODS -->
+  <section class="methods-section section" id="methods">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Payment Methods</span>
+        <h2>How to Send Your Donation</h2>
+        <p>Choose the payment method that works best for you. All methods are secure and verified.</p>
+      </div>
+
+      <div class="methods-grid">
+
+        <!-- Bank Transfer -->
+        <div class="method-card">
+          <div class="method-header">
+            <div class="method-icon"><i class="fas fa-university"></i></div>
+            <h3>Bank Transfer</h3>
+            <span class="method-tag">Recommended</span>
+          </div>
+          <div class="method-body">
+            <p class="method-desc">Send directly to our verified Bank of Kigali account. Suitable for local and international transfers.</p>
+            <div class="bank-details" id="bankDetails">
+              <!-- Rendered by donate.js from localStorage -->
+            </div>
+            <div class="bank-trust">
+              <i class="fas fa-shield-alt"></i>
+              Bank of Kigali confirms EDA has been a customer in good standing since February 2015.
+            </div>
+          </div>
+        </div>
+
+        <!-- MTN MoMo -->
+        <div class="method-card">
+          <div class="method-header">
+            <div class="method-icon mtn-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3>MTN Mobile Money</h3>
+            <span class="method-tag method-tag-yellow">Fast &amp; Easy</span>
+          </div>
+          <div class="method-body">
+            <p class="method-desc">Send via MTN MoMo Pay — quick, easy, and available 24/7 across Rwanda.</p>
+            <div class="momo-steps">
+              <div class="momo-step">
+                <div class="step-num">1</div>
+                <p>Open your <strong>MTN MoMo</strong> app or dial <strong>*182#</strong></p>
+              </div>
+              <div class="momo-step">
+                <div class="step-num">2</div>
+                <p>Select <strong>"Pay via Code"</strong> or <strong>"Send Money"</strong></p>
+              </div>
+              <div class="momo-step">
+                <div class="step-num">3</div>
+                <p>Enter EDA's MoMo Pay code and the amount you wish to donate</p>
+              </div>
+              <div class="momo-step">
+                <div class="step-num">4</div>
+                <p>Confirm with your <strong>PIN</strong> — done! Email us your receipt at <strong>espoireda@gmail.com</strong></p>
+              </div>
+            </div>
+            <div class="momo-contact">
+              <i class="fas fa-phone"></i>
+              For MoMo assistance: <strong>+250 788 539 102</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- WhatsApp / Contact -->
+        <div class="method-card">
+          <div class="method-header">
+            <div class="method-icon wa-icon"><i class="fab fa-whatsapp"></i></div>
+            <h3>WhatsApp / Contact</h3>
+            <span class="method-tag method-tag-green">Direct Support</span>
+          </div>
+          <div class="method-body">
+            <p class="method-desc">Reach out directly to coordinate your donation, ask questions, or arrange alternative payment methods.</p>
+            <div class="contact-methods">
+              <a href="tel:+250788539102" class="contact-method-row">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong>Call Us</strong>
+                  <span>+250 788 539 102</span>
+                </div>
+              </a>
+              <a href="https://wa.me/250785310052" target="_blank" class="contact-method-row wa-row">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>+250 785 310 052</span>
+                </div>
+              </a>
+              <a href="mailto:espoireda@gmail.com" class="contact-method-row">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <strong>Email</strong>
+                  <span>espoireda@gmail.com</span>
+                </div>
+              </a>
+              <div class="contact-method-row">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <strong>Visit Us</strong>
+                  <span>Kigali, Rwanda</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW DONATIONS HELP -->
+  <section class="impact-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Your Impact</span>
+        <h2>Where Your Money Goes</h2>
+        <p>Every dollar you donate is directed to programs that create lasting change across Rwanda.</p>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-item">
+          <img src="images/Picture28-1024x502.jpg" alt="Education" />
+          <div class="impact-body">
+            <div class="impact-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>Education</h3>
+            <p>Educate vulnerable children, fund scholarships, and provide school materials for students in need.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <img src="images/895A0460-1024x487.jpg" alt="Healthcare" />
+          <div class="impact-body">
+            <div class="impact-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Healthcare</h3>
+            <p>Provide medical care, health screenings, and medication access to vulnerable families.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <img src="images/Youth-Impowering-1024x614.jpg" alt="Empowerment" />
+          <div class="impact-body">
+            <div class="impact-icon"><i class="fas fa-female"></i></div>
+            <h3>Youth &amp; Women</h3>
+            <p>Empower youth and women with vocational training, leadership skills, and economic opportunities.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <img src="images/seminer_n-1024x768.jpg" alt="Orphans" />
+          <div class="impact-body">
+            <div class="impact-icon"><i class="fas fa-child"></i></div>
+            <h3>Orphan Care</h3>
+            <p>Support orphans with essentials: food, shelter, clothing, education, and emotional care.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <img src="images/umuganda-1-1024x768.jpg" alt="Water" />
+          <div class="impact-body">
+            <div class="impact-icon"><i class="fas fa-tint"></i></div>
+            <h3>Clean Water</h3>
+            <p>Deliver clean water infrastructure and sanitation solutions to underserved communities.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <img src="images/DAWA.jpg" alt="Seasonal" />
+          <div class="impact-body">
+            <div class="impact-icon"><i class="fas fa-star-and-crescent"></i></div>
+            <h3>Seasonal Relief</h3>
+            <p>Offer Iftar meals, Qurban meat distribution, and support during important religious seasons.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATION FORM MODAL TRIGGER -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>Ready to Make a Difference?</h2>
+        <p>Together for our better future — your generosity changes lives in Rwanda today.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#give" class="btn btn-primary btn-lg"><i class="fas fa-heart"></i> Donate Now</a>
+        <a href="index.html#contact" class="btn btn-outline-dark btn-lg"><i class="fas fa-envelope"></i> Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="logo_updat-removebg-preview.png" alt="Espoir De L'Avenir" class="logo-img footer-logo-img" />
+        </div>
+        <p>Together for our better future. Empowering Rwandan communities since 2014.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#programs">Our Programs</a></li>
+          <li><a href="index.html#seasonal">Seasonal Programs</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Programs</h4>
+        <ul>
+          <li><a href="index.html#programs">Education</a></li>
+          <li><a href="index.html#programs">Orphans Program</a></li>
+          <li><a href="index.html#programs">Healthcare</a></li>
+          <li><a href="index.html#programs">Economic Empowerment</a></li>
+          <li><a href="index.html#programs">Youth &amp; Women</a></li>
+          <li><a href="index.html#programs">Water &amp; Sanitation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
+        <p><i class="fas fa-phone"></i> +250 788 539 102</p>
+        <p><i class="fas fa-envelope"></i> espoireda@gmail.com</p>
+        <a href="#give" class="btn btn-primary footer-donate">Donate Now</a>
+        <br><br>
+        <a href="admin.html" class="admin-panel-link"><i class="fas fa-lock"></i> Admin Panel</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Espoir De L'Avenir. All rights reserved. | Kigali, Rwanda</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- TOAST -->
+  <div class="donate-toast" id="donateToast"></div>
+
+  <script src="donate.js"></script>
+</body>
+</html>
